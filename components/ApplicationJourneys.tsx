@@ -15,7 +15,7 @@ const journeys = [
 function JourneyCard({item,duplicate=false}:{item:(typeof journeys)[number],duplicate?:boolean}) {
   return <Link href={item.href} tabIndex={duplicate?-1:undefined} className="journey-card group" aria-hidden={duplicate||undefined}>
     <div className="relative aspect-[16/10] overflow-hidden rounded-t-3xl">
-      <Image src={item.image} alt={duplicate?'':item.alt} fill sizes="(max-width: 640px) 82vw, 360px" className="object-cover transition duration-700 group-hover:scale-105"/>
+      <Image src={item.image} alt={item.alt} fill sizes="(max-width: 640px) 82vw, 360px" className="object-cover transition duration-700 group-hover:scale-105"/>
       <div className="absolute inset-0 bg-gradient-to-t from-[#081027] via-transparent to-transparent"/>
     </div>
     <div className="p-5"><p className="text-lg font-bold text-white">{item.title}</p><p className="mt-1 text-sm text-gold">{item.detail}</p></div>
