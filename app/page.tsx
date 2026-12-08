@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { HeroSection } from '@/components/HeroSection';
@@ -10,6 +11,10 @@ import { ApplicationJourneys } from '@/components/ApplicationJourneys';
 import { FullApplicationService } from '@/components/FullApplicationService';
 import guides from '@/lib/guides.json';
 import { company, contact, guideImage } from '@/lib/site';
+
+export const metadata: Metadata = {
+  description: 'Apply for a US ITIN from the UK with IRS Certifying Acceptance Agent support. Get help with Form W-7, identity document checks and 1040-NR filing.',
+};
 
 export default function Home(){
   const schema={
